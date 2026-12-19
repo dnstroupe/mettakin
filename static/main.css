@@ -267,3 +267,6 @@ input[type="radio"], input[type="checkbox"] { accent-color: var(--accent); }
   outline: 3px solid var(--fg);
   outline-offset: 2px;
 }
+
+#content { scroll-margin-top: 4rem; }
+#content:focus { outline: none; }
